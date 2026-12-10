@@ -64,7 +64,7 @@ export function ComingSoon() {
           style={{ animationDelay: '380ms' }}
         >
           <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
-            <p className="min-w-0 max-w-[34rem] text-[1.05rem] leading-[1.7] text-ink/85 md:col-span-6 lg:col-span-5">
+            <p className="min-w-0 max-w-[40rem] font-serif text-[1.4rem] leading-[1.5] text-ink/90 sm:text-[1.55rem] md:col-span-6 lg:col-span-6">
               Shoppeey is bringing together beautiful dresses, delicate jewellery and thoughtfully curated home decor.
               Discover a more delightful way to shop. Something special is on its way.
             </p>
