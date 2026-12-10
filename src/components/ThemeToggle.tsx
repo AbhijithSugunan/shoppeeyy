@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 
 type Theme = 'light' | 'dark'
 const KEY = 'shoppeey-theme'
@@ -13,27 +13,9 @@ function apply(theme: Theme) {
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', THEME_COLOR[theme])
 }
 
-/** Light/dark switch. Follows the system setting until the visitor picks one. */
+/** Light/dark switch. The site opens light; a visitor's choice is remembered. */
 export function ThemeToggle() {
   const [theme, setTheme] = useState<Theme>(current)
-
-  useEffect(() => {
-    const media = matchMedia('(prefers-color-scheme: dark)')
-    const onChange = (e: MediaQueryListEvent) => {
-      let saved: string | null = null
-      try {
-        saved = localStorage.getItem(KEY)
-      } catch {
-        /* storage unavailable */
-      }
-      if (saved) return
-      const next: Theme = e.matches ? 'dark' : 'light'
-      apply(next)
-      setTheme(next)
-    }
-    media.addEventListener('change', onChange)
-    return () => media.removeEventListener('change', onChange)
-  }, [])
 
   function toggle() {
     const next: Theme = theme === 'dark' ? 'light' : 'dark'
