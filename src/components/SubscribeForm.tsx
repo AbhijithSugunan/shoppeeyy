@@ -77,7 +77,7 @@ export function SubscribeForm() {
           type="submit"
           aria-label="Subscribe"
           disabled={state.kind === 'submitting'}
-          className="group grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-ink text-canvas transition-all duration-300 hover:scale-105 hover:bg-[#2b2925] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-accent disabled:cursor-wait disabled:opacity-60"
+          className="group grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-ink text-canvas transition-all duration-300 hover:scale-105 hover:bg-ink/85 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-accent disabled:cursor-wait disabled:opacity-60"
         >
           <svg
             viewBox="0 0 24 24"
@@ -101,7 +101,7 @@ export function SubscribeForm() {
         role={hasProblem ? 'alert' : 'status'}
         aria-live="polite"
         className={`mt-3 min-h-[1.5rem] text-sm leading-relaxed ${
-          hasProblem ? 'text-[#c45a33]' : 'text-muted'
+          hasProblem ? 'text-danger' : 'text-muted'
         }`}
       >
         {message}

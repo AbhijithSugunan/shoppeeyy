@@ -31,7 +31,7 @@ export function BloomMark({ size = 26, className }: Props) {
           transform={`rotate(${a} 32 32)`}
         />
       ))}
-      <circle cx="32" cy="32" r="5" fill="#FAF9F6" />
+      <circle cx="32" cy="32" r="5" className="fill-canvas" />
     </svg>
   )
 }

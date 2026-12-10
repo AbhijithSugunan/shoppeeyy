@@ -8,6 +8,7 @@
   --color-peach: #f6b48f;
   --color-blush: #ec8aa6;
   --color-line: #e7e3dc;
+  --color-danger: #c45a33;
 
   --font-serif: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -26,8 +27,19 @@
   }
 }
 
+/* Dark theme: same tokens, re-pointed. Set on <html> by the inline script in index.html. */
+:root[data-theme='dark'] {
+  --color-canvas: #141311;
+  --color-ink: #f3efe8;
+  --color-muted: #a29b92;
+  --color-line: #2e2b27;
+  --color-danger: #f29a78;
+  color-scheme: dark;
+}
+
 @layer base {
   html {
+    transition: background-color 300ms ease, color 300ms ease;
     background: var(--color-canvas);
     color: var(--color-ink);
     -webkit-font-smoothing: antialiased;
@@ -38,6 +50,9 @@
   }
   ::selection {
     background: #f6d2bf;
+  }
+  :root[data-theme='dark'] ::selection {
+    background: #6b3f2c;
   }
 }
 

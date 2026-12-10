@@ -1,4 +1,5 @@
 import { Logo } from '../../components/Logo'
+import { ThemeToggle } from '../../components/ThemeToggle'
 import { SubscribeForm } from '../../components/SubscribeForm'
 import { site } from '../../config/site'
 
@@ -11,28 +12,31 @@ export function ComingSoon() {
       {/* Header */}
       <header className="animate-rise flex items-center justify-between py-7 sm:py-9">
         <Logo />
-        <a
-          href={`mailto:${site.email}`}
-          aria-label={`Email ${site.email}`}
-          className={`${linkClass} -m-2.5 p-2.5 text-sm min-[440px]:m-0 min-[440px]:p-0`}
-        >
-          <span className="hidden min-[440px]:inline">{site.email}</span>
-          <svg
-            className="min-[440px]:hidden"
-            viewBox="0 0 24 24"
-            width="22"
-            height="22"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
+        <div className="flex items-center gap-4 sm:gap-6">
+          <a
+            href={`mailto:${site.email}`}
+            aria-label={`Email ${site.email}`}
+            className={`${linkClass} -m-2.5 p-2.5 text-sm min-[440px]:m-0 min-[440px]:p-0`}
           >
-            <rect x="3" y="5" width="18" height="14" rx="2" />
-            <path d="m4 7 8 6 8-6" />
-          </svg>
-        </a>
+            <span className="hidden min-[440px]:inline">{site.email}</span>
+            <svg
+              className="min-[440px]:hidden"
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m4 7 8 6 8-6" />
+            </svg>
+          </a>
+          <ThemeToggle />
+        </div>
       </header>
 
       <main className="flex flex-1 flex-col justify-center pt-10 pb-14 sm:pt-14 lg:pt-4 lg:pb-12">
@@ -46,7 +50,7 @@ export function ComingSoon() {
           </p>
           <h1
             id="headline"
-            className="animate-rise font-serif text-[clamp(2.75rem,13vw,11.5rem)] leading-[0.92] font-normal tracking-[-0.035em] text-balance"
+            className="animate-rise font-serif text-[clamp(2.75rem,13vw,10.5rem)] leading-[1.04] font-normal tracking-[-0.035em] text-balance"
             style={{ animationDelay: '220ms' }}
           >
             Shopping, made <em className="text-gradient font-medium">beautiful.</em>
@@ -56,7 +60,7 @@ export function ComingSoon() {
         {/* Announcement */}
         <section
           aria-label="Announcement"
-          className="animate-rise mt-12 border-t border-line pt-9 sm:mt-16 sm:pt-12"
+          className="animate-rise mt-12 border-t border-line pt-9 sm:mt-16 sm:pt-12 lg:mt-12"
           style={{ animationDelay: '380ms' }}
         >
           <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
