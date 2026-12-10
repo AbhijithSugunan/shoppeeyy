@@ -2,7 +2,7 @@ type Props = { size?: number; className?: string }
 
 const PETAL_ANGLES = [0, 72, 144, 216, 288]
 
-/** Shoppeey "Bloom" mark: five soft gradient petals around a light centre. */
+/** Shoppeeyy "Bloom" mark: five soft gradient petals around a light centre. */
 export function BloomMark({ size = 26, className }: Props) {
   return (
     <svg

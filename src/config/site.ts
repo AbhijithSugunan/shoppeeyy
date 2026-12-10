@@ -1,7 +1,7 @@
 // Single source of truth for brand details used across the site.
 // Replace placeholders here when real accounts exist.
 export const site = {
-  name: 'Shoppeey',
+  name: 'Shoppeeyy',
   email: 'toshoppeeyy@gmail.com',
   // Set to null to render a non-clickable placeholder instead.
   instagramUrl: 'https://www.instagram.com/shoppeeyy/' as string | null,

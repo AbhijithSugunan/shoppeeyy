@@ -27,7 +27,7 @@ const brandDefs = `
   <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#F08A62"/><stop offset="0.5" stop-color="#F6B48F"/><stop offset="1" stop-color="#EC8AA6"/>
   </linearGradient>
-  <linearGradient id="eey" gradientUnits="userSpaceOnUse" x1="210" y1="0" x2="290" y2="40">
+  <linearGradient id="eey" gradientUnits="userSpaceOnUse" x1="210" y1="0" x2="320" y2="40">
     <stop offset="0" stop-color="#F08A62"/><stop offset="0.5" stop-color="#F6B48F"/><stop offset="1" stop-color="#EC8AA6"/>
   </linearGradient>
   <radialGradient id="dot" cx="0.3" cy="0.25" r="0.95">
@@ -41,7 +41,7 @@ const og = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" vi
   <defs>${brandDefs}</defs>
   <rect width="1200" height="630" fill="#FAF9F6"/>
   ${bloom(98, 76, 0.62)}
-  <text x="126" y="90" font-family="Cormorant Garamond" font-weight="500" font-size="42" fill="#171613">Shopp<tspan font-style="italic" fill="url(#eey)">eey</tspan></text>
+  <text x="126" y="90" font-family="Cormorant Garamond" font-weight="500" font-size="42" fill="#171613">Shopp<tspan font-style="italic" fill="url(#eey)">eeyy</tspan></text>
   <text x="80" y="300" font-family="Inter" font-size="24" fill="#77736E">A little something beautiful is coming.</text>
   <text x="76" y="436" font-family="Cormorant Garamond" font-size="106" fill="#171613">Shopping, made <tspan font-weight="500" font-style="italic" fill="url(#word)">beautiful.</tspan></text>
   <line x1="80" y1="520" x2="1120" y2="520" stroke="#E7E3DC" stroke-width="1"/>

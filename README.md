@@ -1,6 +1,6 @@
-# Shoppeey
+# Shoppeeyy
 
-Phase 1: the Coming Soon landing page for Shoppeey, an online shop for dresses, jewellery and home decor.
+Phase 1: the Coming Soon landing page for Shoppeeyy, an online shop for dresses, jewellery and home decor.
 
 **Stack:** React, TypeScript, Vite and Tailwind CSS v4, with self-hosted fonts (Cormorant Garamond and Inter via Fontsource).
 
@@ -9,7 +9,7 @@ Phase 1: the Coming Soon landing page for Shoppeey, an online shop for dresses, 
 ```bash
 npm install
 npm run dev
-npm run build    # production build in dist/ (also renders the share image and touch icon)
+npm run build    # production build in dist/
 ```
 
 ## Structure
@@ -21,7 +21,6 @@ src/
   components/                  shared UI (Logo, SubscribeForm)
   features/coming-soon/        the Phase 1 page
   App.tsx                      swap in routing and the storefront here later
-scripts/generate-images.mjs    renders og-image.png and apple-touch-icon.png before each build
 ```
 
 ## Email sign-ups

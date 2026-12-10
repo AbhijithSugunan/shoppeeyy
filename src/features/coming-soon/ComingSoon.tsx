@@ -65,7 +65,7 @@ export function ComingSoon() {
         >
           <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
             <p className="min-w-0 max-w-[40rem] font-serif text-[1.4rem] leading-[1.5] text-ink/90 sm:text-[1.55rem] md:col-span-6 lg:col-span-6">
-              Shoppeey is bringing together beautiful dresses, delicate jewellery and thoughtfully curated home decor.
+              Shoppeeyy is bringing together beautiful dresses, delicate jewellery and thoughtfully curated home decor.
               Discover a more delightful way to shop. Something special is on its way.
             </p>
             <div className="min-w-0 md:col-span-5 md:col-start-8 lg:col-span-4 lg:col-start-9">
