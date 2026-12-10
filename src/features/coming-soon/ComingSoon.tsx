@@ -84,9 +84,9 @@ export function ComingSoon() {
           <p className="text-ink/80">A new way to shop is coming.</p>
           <p className="flex items-center gap-2">
             Made with love.
-            <span className="inline-flex gap-1" aria-hidden="true">
-              {['text-accent', 'text-peach', 'text-blush'].map((c) => (
-                <svg key={c} viewBox="0 0 24 24" width="12" height="12" className={c} fill="currentColor">
+            <span className="inline-flex gap-1 text-[#e0344b]" aria-hidden="true">
+              {[0, 1, 2].map((i) => (
+                <svg key={i} viewBox="0 0 24 24" width="12" height="12" fill="currentColor">
                   <path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 5.4 3.3 1.8-2.1 3.3-3.3 5.4-3.3 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21Z" />
                 </svg>
               ))}
