@@ -5,7 +5,7 @@ const KEY = 'shoppeey-theme'
 const THEME_COLOR: Record<Theme, string> = { light: '#FAF9F6', dark: '#141311' }
 
 function current(): Theme {
-  return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'
+  return document.documentElement.dataset.theme === 'light' ? 'light' : 'dark'
 }
 
 function apply(theme: Theme) {
@@ -13,7 +13,7 @@ function apply(theme: Theme) {
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', THEME_COLOR[theme])
 }
 
-/** Light/dark switch. The site opens light; a visitor's choice is remembered. */
+/** Light/dark switch. The site opens dark; a visitor's choice is remembered. */
 export function ThemeToggle() {
   const [theme, setTheme] = useState<Theme>(current)
 

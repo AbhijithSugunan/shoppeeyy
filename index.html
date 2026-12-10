@@ -8,16 +8,16 @@
       name="description"
       content="Something beautiful is coming. Shoppeeyy brings together thoughtfully curated fashion, jewellery and home decor."
     />
-    <meta name="theme-color" content="#FAF9F6" />
-    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#141311" />
+    <meta name="color-scheme" content="dark light" />
     <script>
-      // Light by default; apply a saved dark choice before first paint (no flash).
+      // Dark by default; apply a saved light choice before first paint (no flash).
       ;(function () {
         var t
         try { t = localStorage.getItem('shoppeey-theme') } catch (e) {}
-        if (t !== 'dark') t = 'light'
+        if (t !== 'light') t = 'dark'
         document.documentElement.dataset.theme = t
-        if (t === 'dark') document.querySelector('meta[name=theme-color]').content = '#141311'
+        if (t === 'light') document.querySelector('meta[name=theme-color]').content = '#FAF9F6'
       })()
     </script>
 
